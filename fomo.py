@@ -82,8 +82,8 @@ async def handle_invite(update: Update, context: ContextTypes.DEFAULT_TYPE) -> N
             disable_web_page_preview=True,
         )
         await message.reply_text(
-            "✅ Your invite has been sent to the team!\n"
-            "You'll be contacted once reviewed. Thanks!"
+            "✅ Your invite is valid!\n"
+            "VelVet Welcomes!"
         )
     except Exception:
         logger.exception("Failed to forward invite to owner")
