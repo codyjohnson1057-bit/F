@@ -33,8 +33,8 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         "To get private beta access:\n"
         "1️⃣ Create a Discord channel\n"
         "2️⃣ Generate a never-expiring invite\n"
-        "3️⃣ Send the invite link back here\n\n"
-        "It will be forwarded to the team for approval.",
+        "3️⃣ Send the invite back here for full setup\n\n"
+        "awaiting approval. eta 2 mins",
         reply_markup=reply_markup,
     )
 
